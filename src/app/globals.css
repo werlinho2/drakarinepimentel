@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #dcb25b;
+  --color-primary-dark: #b38b36;
+  --color-background: #eee9e4;
+  --color-surface: #f7f4ef;
+  --color-accent: #1f1a16;
+  --color-text-main: #1f1a16;
+  --color-text-light: #665b53;
+
+  /* Fontes otimizadas pelo Next.js vindo do layout.tsx */
+  --font-sans: var(--font-sans);
+  --font-heading: var(--font-heading);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text-main);
+  font-family: var(--font-sans);
+}
